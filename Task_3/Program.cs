@@ -97,9 +97,9 @@ class Song
     }
 }
 
-public class Program
+class Program
 {
-    public static void Main()
+    static void Main()
     {
         int n = int.Parse(Console.ReadLine());
         List<Song> playlist = new List<Song>();
